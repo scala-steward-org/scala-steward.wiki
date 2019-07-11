@@ -1,5 +1,6 @@
 ## Blog posts about Scala Steward
 
+* 2019-07-10: [Keep your projects up-to-date with Scala Steward](https://www.scala-lang.org/blog/2019/07/10/announcing-scala-steward.html)
 * 2019-05-28: [How we manage our Scala dependencies at Chartboost](https://engineering.chartboost.com/how-we-manage-our-scala-dependencies-at-chartboost-5983f55e3632)
 * 2019-03-20: [OVO’s 3rd Open Source Friday](https://tech.ovoenergy.com/ovos-3rd-open-source-friday/)
 
