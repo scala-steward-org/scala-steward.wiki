@@ -1,8 +1,17 @@
+## Blog posts about Scala Steward
+
+* 2019-05-28: [How we manage our Scala dependencies at Chartboost](https://engineering.chartboost.com/how-we-manage-our-scala-dependencies-at-chartboost-5983f55e3632)
+* 2019-03-20: [OVO’s 3rd Open Source Friday](https://tech.ovoenergy.com/ovos-3rd-open-source-friday/)
+
+## Scala Steward mentioned on Stack Overflow
+
+* https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
+
+---
+
 * [created pull requests](https://github.com/pulls?q=author%3Ascala-steward+is%3Apr)
 * [created pull requests with failure status](https://github.com/pulls?q=author%3Ascala-steward+is%3Apr+status%3Afailure)
 * [merged pull requests](https://github.com/pulls?q=author%3Ascala-steward+is%3Amerged+sort%3Aupdated-desc)
-* https://engineering.chartboost.com/how-we-manage-our-scala-dependencies-at-chartboost-5983f55e3632
-* https://tech.ovoenergy.com/ovos-3rd-open-source-friday/
 * https://twitter.com/tpolecat/status/1131233691730997249
 * https://twitter.com/milessabin/status/1120984341180497921
-* https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
+
