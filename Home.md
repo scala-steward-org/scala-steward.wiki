@@ -13,6 +13,8 @@
 * [created pull requests](https://github.com/pulls?q=author%3Ascala-steward+is%3Apr)
 * [created pull requests with failure status](https://github.com/pulls?q=author%3Ascala-steward+is%3Apr+status%3Afailure)
 * [merged pull requests](https://github.com/pulls?q=author%3Ascala-steward+is%3Amerged+sort%3Aupdated-desc)
+* https://github.com/lightbend/mima/releases/tag/0.5.0
+* https://twitter.com/kubukoz/status/1149591147880169475
 * https://twitter.com/tpolecat/status/1131233691730997249
 * https://twitter.com/milessabin/status/1120984341180497921
 
