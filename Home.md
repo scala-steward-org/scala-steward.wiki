@@ -14,6 +14,7 @@
 * [created pull requests](https://github.com/pulls?q=author%3Ascala-steward+is%3Apr)
 * [created pull requests with failure status](https://github.com/pulls?q=author%3Ascala-steward+is%3Apr+status%3Afailure)
 * [merged pull requests](https://github.com/pulls?q=author%3Ascala-steward+is%3Amerged+sort%3Aupdated-desc)
+* https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
 * http://w.pitula.me/presentations/2019-07-lxscala/#/
 * https://de.slideshare.net/TomaszKogut/sync-considered-unethical
 * https://github.com/lightbend/mima/releases/tag/0.5.0
