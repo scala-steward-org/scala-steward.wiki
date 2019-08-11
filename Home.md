@@ -1,5 +1,6 @@
 ## Blog posts about Scala Steward
 
+* https://medium.com/@tanishiking/running-scala-steward-periodically-on-aws-fargate-3d3d202f0f7
 * https://jaxenter.de/scala-steward-dependency-management-85361
 * 2019-07-10: [Keep your projects up-to-date with Scala Steward](https://www.scala-lang.org/blog/2019/07/10/announcing-scala-steward.html)
 * 2019-05-28: [How we manage our Scala dependencies at Chartboost](https://engineering.chartboost.com/how-we-manage-our-scala-dependencies-at-chartboost-5983f55e3632)
