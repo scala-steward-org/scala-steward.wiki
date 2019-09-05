@@ -23,3 +23,5 @@
 * https://twitter.com/tpolecat/status/1131233691730997249
 * https://twitter.com/milessabin/status/1120984341180497921
 * https://habr.com/ru/company/oleg-bunin/blog/465391/
+* https://twitter.com/travisbrown/status/1169567879668424704
+* https://twitter.com/milessabin/status/1169319702780399618
