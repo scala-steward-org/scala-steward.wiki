@@ -25,3 +25,4 @@
 * https://habr.com/ru/company/oleg-bunin/blog/465391/
 * https://twitter.com/travisbrown/status/1169567879668424704
 * https://twitter.com/milessabin/status/1169319702780399618
+* https://medium.com/permutive/community-engineering-report-ff89378e7614
