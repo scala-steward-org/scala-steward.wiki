@@ -26,3 +26,4 @@
 * https://twitter.com/travisbrown/status/1169567879668424704
 * https://twitter.com/milessabin/status/1169319702780399618
 * https://medium.com/permutive/community-engineering-report-ff89378e7614
+* https://twitter.com/47deg/status/1179679774794498048
