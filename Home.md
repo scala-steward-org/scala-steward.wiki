@@ -1,5 +1,6 @@
 ## Blog posts about Scala Steward
 
+* 2019-11-12: [TMWL October’19 — Scala Steward, DB index and a React hack](https://blog.softwaremill.com/tmwl-october19-scala-steward-tables-in-db-index-and-a-react-hack-ec51e56aa581)
 * 2019-08-10: [Running scala-steward periodically on AWS Fargate](https://medium.com/@tanishiking/running-scala-steward-periodically-on-aws-fargate-3d3d202f0f7)
 * https://jaxenter.de/scala-steward-dependency-management-85361
 * 2019-07-10: [Keep your projects up-to-date with Scala Steward](https://www.scala-lang.org/blog/2019/07/10/announcing-scala-steward.html)
