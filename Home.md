@@ -11,6 +11,15 @@
 
 * https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
 
+## Scala Steward mentioned on Twitter
+
+* https://twitter.com/kubukoz/status/1149591147880169475
+* https://twitter.com/tpolecat/status/1131233691730997249
+* https://twitter.com/milessabin/status/1120984341180497921
+* https://twitter.com/travisbrown/status/1169567879668424704
+* https://twitter.com/milessabin/status/1169319702780399618
+* https://twitter.com/47deg/status/1179679774794498048
+
 ---
 
 * [created pull requests](https://github.com/pulls?q=author%3Ascala-steward+is%3Apr)
@@ -20,11 +29,5 @@
 * http://w.pitula.me/presentations/2019-07-lxscala/#/
 * https://de.slideshare.net/TomaszKogut/sync-considered-unethical
 * https://github.com/lightbend/mima/releases/tag/0.5.0
-* https://twitter.com/kubukoz/status/1149591147880169475
-* https://twitter.com/tpolecat/status/1131233691730997249
-* https://twitter.com/milessabin/status/1120984341180497921
 * https://habr.com/ru/company/oleg-bunin/blog/465391/
-* https://twitter.com/travisbrown/status/1169567879668424704
-* https://twitter.com/milessabin/status/1169319702780399618
 * https://medium.com/permutive/community-engineering-report-ff89378e7614
-* https://twitter.com/47deg/status/1179679774794498048
