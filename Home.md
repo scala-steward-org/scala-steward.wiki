@@ -11,7 +11,7 @@
 
 * https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
 
-## Scala Steward mentioned on Twitter
+## Noteworthy mentions of Scala Steward on Twitter
 
 * https://twitter.com/milessabin/status/1184030930958258176
 * https://twitter.com/kubukoz/status/1149591147880169475
