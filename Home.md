@@ -13,6 +13,7 @@
 
 ## Scala Steward mentioned on Twitter
 
+* https://twitter.com/milessabin/status/1184030930958258176
 * https://twitter.com/kubukoz/status/1149591147880169475
 * https://twitter.com/tpolecat/status/1131233691730997249
 * https://twitter.com/milessabin/status/1120984341180497921
