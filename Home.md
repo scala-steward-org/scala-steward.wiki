@@ -29,3 +29,4 @@
 * https://github.com/lightbend/mima/releases/tag/0.5.0
 * https://habr.com/ru/company/oleg-bunin/blog/465391/
 * https://medium.com/permutive/community-engineering-report-ff89378e7614
+* https://github.com/pwliwanow/foundationdb4s/pull/75
