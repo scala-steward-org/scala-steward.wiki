@@ -33,3 +33,4 @@
 * https://github.com/pwliwanow/foundationdb4s/pull/75
 * https://github.com/albuch/sbt-dependency-check/pull/107
 * https://github.com/metabookmarks/sbt-plantuml-plugin/pull/21
+* https://github.com/sangria-graphql-org/sangria-msgpack/pull/15
