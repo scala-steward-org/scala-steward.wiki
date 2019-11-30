@@ -31,8 +31,6 @@
 * https://medium.com/permutive/community-engineering-report-ff89378e7614
 
 * https://github.com/pwliwanow/foundationdb4s/pull/75
-* https://github.com/albuch/sbt-dependency-check/pull/107
-* https://github.com/metabookmarks/sbt-plantuml-plugin/pull/21
 * https://github.com/sangria-graphql-org/sangria-msgpack/pull/15
 
 * https://github.com/pulls?q=https%3A%2F%2Fraw.githubusercontent.com%2Fscalatest%2Fautofix%2Fe4de53fa40fac423bd64d165ff36bde38ce52388%2F3.1.x%2Frules%2Fsrc%2Fmain%2Fscala%2Forg%2Fscalatest%2Fautofix%2Fv3_1_x%2FRewriteDeprecatedNames.scala&type=Issues
