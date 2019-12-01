@@ -13,11 +13,11 @@
 
 ## Noteworthy mentions of Scala Steward on Twitter
 
-* https://twitter.com/milessabin/status/1184030930958258176
-* https://twitter.com/kubukoz/status/1149591147880169475
-* https://twitter.com/tpolecat/status/1131233691730997249
-* https://twitter.com/milessabin/status/1120984341180497921
-* https://twitter.com/travisbrown/status/1169567879668424704
+* 2019-10-15: https://twitter.com/milessabin/status/1184030930958258176
+* 2019-09-05: https://twitter.com/travisbrown/status/1169567879668424704
+* 2019-07-12: https://twitter.com/kubukoz/status/1149591147880169475
+* 2019-05-22: https://twitter.com/tpolecat/status/1131233691730997249
+* 2019-04-24: https://twitter.com/milessabin/status/1120984341180497921
 * https://twitter.com/milessabin/status/1169319702780399618
 * https://twitter.com/47deg/status/1179679774794498048
 
