@@ -30,6 +30,7 @@
 * https://habr.com/ru/company/oleg-bunin/blog/465391/
 * https://medium.com/permutive/community-engineering-report-ff89378e7614
 
+* https://github.com/iheartradio/lihua/pull/75
 * https://github.com/pwliwanow/foundationdb4s/pull/75
 * https://github.com/sangria-graphql-org/sangria-msgpack/pull/15
 
