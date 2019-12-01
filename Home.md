@@ -6,6 +6,7 @@
 * 2019-07-10: [Keep your projects up-to-date with Scala Steward](https://www.scala-lang.org/blog/2019/07/10/announcing-scala-steward.html)
 * 2019-05-28: [How we manage our Scala dependencies at Chartboost](https://engineering.chartboost.com/how-we-manage-our-scala-dependencies-at-chartboost-5983f55e3632)
 * 2019-03-20: [OVO’s 3rd Open Source Friday](https://tech.ovoenergy.com/ovos-3rd-open-source-friday/)
+* 2019-01-13: [Sync considered unethical](https://de.slideshare.net/TomaszKogut/sync-considered-unethical)
 
 ## Scala Steward mentioned on Stack Overflow
 
@@ -25,7 +26,6 @@
 
 * https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
 * http://w.pitula.me/presentations/2019-07-lxscala/#/
-* https://de.slideshare.net/TomaszKogut/sync-considered-unethical
 * https://github.com/lightbend/mima/releases/tag/0.5.0
 * https://habr.com/ru/company/oleg-bunin/blog/465391/
 * https://medium.com/permutive/community-engineering-report-ff89378e7614
