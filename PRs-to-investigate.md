@@ -1,8 +1,8 @@
 * 2019-12-19: https://github.com/Slakah/uritemplate4s/pull/146
-```
-2019-12-19 06:33:33,683 INFO  Found 1 update:
-  org.typelevel:{(cats-core, cats-core_2.12, cats-core_2.13, cats-core_sjs0.6_2.12, cats-core_sjs0.6_2.13), (cats-core, cats-core_sjs0.6_2.13), (cats-kernel, cats-kernel_2.12, cats-kernel_2.13, cats-kernel_sjs0.6_2.12, cats-kernel_sjs0.6_2.13), (cats-kernel, cats-kernel_sjs0.6_2.13), (cats-macros, cats-macros_2.12, cats-macros_2.13, cats-macros_sjs0.6_2.12, cats-macros_sjs0.6_2.13), (cats-macros, cats-macros_sjs0.6_2.13)} : 2.0.0 -> 2.1.0
-```
+  ```
+  2019-12-19 06:33:33,683 INFO  Found 1 update:
+    org.typelevel:{(cats-core, cats-core_2.12, cats-core_2.13, cats-core_sjs0.6_2.12, cats-core_sjs0.6_2.13), (cats-core, cats-core_sjs0.6_2.13), (cats-kernel, cats-kernel_2.12, cats-kernel_2.13, cats-kernel_sjs0.6_2.12, cats-kernel_sjs0.6_2.13), (cats-kernel, cats-kernel_sjs0.6_2.13), (cats-macros, cats-macros_2.12, cats-macros_2.13, cats-macros_sjs0.6_2.12, cats-macros_sjs0.6_2.13), (cats-macros, cats-macros_sjs0.6_2.13)} : 2.0.0 -> 2.1.0
+  ```
 
 * 2019-12-18: https://github.com/47deg/sbt-org-policies/pull/1225
 * 2019-11-30: https://github.com/iheartradio/lihua/pull/75
