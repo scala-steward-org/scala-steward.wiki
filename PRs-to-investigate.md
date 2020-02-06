@@ -1,3 +1,5 @@
+* 2020-02-06: https://github.com/scalameta/metals/pull/1378
+
 * 2019-12-19: https://github.com/Slakah/uritemplate4s/pull/146
   ```
   DependencyOutdated(Dependency(org.typelevel,ArtifactId(cats-core,List(cats-core_2.13, cats-core_sjs0.6_2.13)),2.0.0,None,None,Some(test)),Single(org.typelevel,ArtifactId(cats-core,List(cats-core_2.13, cats-core_sjs0.6_2.13)),2.0.0,NonEmptyList(2.1.0),None,None))
