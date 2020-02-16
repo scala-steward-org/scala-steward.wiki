@@ -26,7 +26,7 @@
 
 ---
 
-* https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6?u=fthomas
+* https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
 * https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
 * http://w.pitula.me/presentations/2019-07-lxscala/#/
 * https://github.com/lightbend/mima/releases/tag/0.5.0
