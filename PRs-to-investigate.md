@@ -1,3 +1,5 @@
+* 2020-02-15: https://github.com/beautiful-scala/scalastyle/pull/19
+
 * 2020-02-06: https://github.com/scalameta/metals/pull/1378
 
 * 2019-12-19: https://github.com/Slakah/uritemplate4s/pull/146
