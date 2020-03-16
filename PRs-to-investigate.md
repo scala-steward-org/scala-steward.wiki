@@ -1,8 +1,10 @@
-* 2020-02-15: https://github.com/beautiful-scala/scalastyle/pull/19
+* [ ] 2020-03-01: https://github.com/permutive/fs2-google-pubsub/pull/76
 
-* 2020-02-06: https://github.com/scalameta/metals/pull/1378
+* [ ] 2020-02-15: https://github.com/beautiful-scala/scalastyle/pull/19
 
-* 2019-12-19: https://github.com/Slakah/uritemplate4s/pull/146
+* [ ] 2020-02-06: https://github.com/scalameta/metals/pull/1378
+
+* [x] 2019-12-19: https://github.com/Slakah/uritemplate4s/pull/146
   ```
   DependencyOutdated(Dependency(org.typelevel,ArtifactId(cats-core,List(cats-core_2.13, cats-core_sjs0.6_2.13)),2.0.0,None,None,Some(test)),Single(org.typelevel,ArtifactId(cats-core,List(cats-core_2.13, cats-core_sjs0.6_2.13)),2.0.0,NonEmptyList(2.1.0),None,None))
   DependencyOutdated(Dependency(org.typelevel,ArtifactId(cats-core,List(cats-core_sjs0.6_2.13)),                2.0.0,None,None,None),Single(org.typelevel,ArtifactId(cats-core,List(cats-core_2.13, cats-core_sjs0.6_2.13)),2.0.0,NonEmptyList(2.1.0),None,None))
@@ -12,5 +14,6 @@
   ```
   Fixed by https://github.com/fthomas/scala-steward/pull/1179.
 
-* 2019-12-18: https://github.com/47deg/sbt-org-policies/pull/1225
-* 2019-11-30: https://github.com/iheartradio/lihua/pull/75
+* [ ] 2019-12-18: https://github.com/47deg/sbt-org-policies/pull/1225
+
+* [ ] 2019-11-30: https://github.com/iheartradio/lihua/pull/75
