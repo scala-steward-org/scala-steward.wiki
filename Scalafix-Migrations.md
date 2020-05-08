@@ -1,4 +1,4 @@
-## 
+## dev.zio:zio-test 1.0.0-RC18
 https://github.com/pulls?q=author%3Ascala-steward+is%3Apr+%22github%3Azio%2Fzio%2FCurriedAssert%22
 
 ## ScalaTest 3.1.0
