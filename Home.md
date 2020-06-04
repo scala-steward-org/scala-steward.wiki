@@ -12,6 +12,7 @@
 
 ## Scala Steward mentioned on Stack Overflow
 
+* 2020-04-05: https://stackoverflow.com/q/61037046/460387
 * 2019-01-22: https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
 
 ## Noteworthy mentions of Scala Steward on Twitter
