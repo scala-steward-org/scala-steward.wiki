@@ -1,5 +1,7 @@
 * [ ] 2020-07-03: https://github.com/milessabin/shapeless/pull/1035/files, https://twitter.com/Joro_Kr/status/1278929344652599296
 
+* [ ] 2020-05-16: https://github.com/typelevel/cats-tagless/pull/143
+
 * [ ] 2020-03-01: https://github.com/permutive/fs2-google-pubsub/pull/76
 
 * [ ] 2020-02-15: https://github.com/beautiful-scala/scalastyle/pull/19
