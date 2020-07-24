@@ -1,4 +1,4 @@
-* [ ] 2020-07-03: https://github.com/milessabin/shapeless/pull/1035/files, https://twitter.com/Joro_Kr/status/1278929344652599296
+* [x] 2020-07-03: https://github.com/milessabin/shapeless/pull/1035/files, https://twitter.com/Joro_Kr/status/1278929344652599296. Fixed by https://github.com/scala-steward-org/scala-steward/pull/1528.
 
 * [ ] 2020-05-16: https://github.com/typelevel/cats-tagless/pull/143
 
