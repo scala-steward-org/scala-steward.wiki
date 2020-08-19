@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* 2020-08-15: [Running scala steward on private repos](http://www.roundcrisis.com/2020/08/15/Scala-Steward-locally/)
 * 2019-12-31: [Scala tooling in 2019](https://geirsson.com/2019.html)
 * 2019-11-26: [Is your infrastructure ready for microservices?](https://blog.softwaremill.com/is-your-infrastructure-ready-for-microservices-52a638032413)
 * 2019-11-12: [TMWL October’19 — Scala Steward, DB index and a React hack](https://blog.softwaremill.com/tmwl-october19-scala-steward-tables-in-db-index-and-a-react-hack-ec51e56aa581)
