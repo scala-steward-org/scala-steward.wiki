@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers
 * https://xuwei-k.hatenablog.com/entry/2020/10/17/005726
 * https://creators-note.chatwork.com/entry/2020/10/05/180208
 * 2020-08-15: [Running scala steward on private repos](http://www.roundcrisis.com/2020/08/15/Scala-Steward-locally/)
