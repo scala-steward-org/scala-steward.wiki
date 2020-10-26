@@ -2,7 +2,7 @@
 
 * https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers
 * 2020-10-17: https://xuwei-k.hatenablog.com/entry/2020/10/17/005726
-* 2020-10-05: https://creators-note.chatwork.com/entry/2020/10/05/180208
+* 2020-10-05: [Scala Steward を CircleCI で定期実行させる方法](https://creators-note.chatwork.com/entry/2020/10/05/180208)
 * 2020-08-15: [Running scala steward on private repos](http://www.roundcrisis.com/2020/08/15/Scala-Steward-locally/)
 * 2019-12-31: [Scala tooling in 2019](https://geirsson.com/2019.html)
 * 2019-11-26: [Is your infrastructure ready for microservices?](https://blog.softwaremill.com/is-your-infrastructure-ready-for-microservices-52a638032413)
