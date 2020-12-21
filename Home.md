@@ -23,6 +23,7 @@
 
 ## Noteworthy mentions of Scala Steward on Twitter
 
+* 2020-11-10: https://twitter.com/posco/status/1326235932937236481
 * 2020-02-11: https://twitter.com/dwijnand/status/1227236061019021314
 * 2019-10-15: https://twitter.com/milessabin/status/1184030930958258176
 * 2019-10-03: https://twitter.com/47deg/status/1179679774794498048
