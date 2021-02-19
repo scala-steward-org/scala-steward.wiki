@@ -1,10 +1,11 @@
-* Updates org.typelevel:cats-core from 2.4.1 to 2.4.2.
+* [x] 2021-02-18: Updates org.typelevel:cats-core from 2.4.1 to 2.4.2.
   ```scala
   val cats = "2.4.1"
   val scalaReactJsTestState = "2.4.1"
   ```
+  Fixed by https://github.com/scala-steward-org/scala-steward/pull/1945
 
-* https://github.com/coursier/coursier/pull/1845
+* [ ] https://github.com/coursier/coursier/pull/1845
 * https://github.com/typelevel/cats/pull/3602
 * https://github.com/broadinstitute/cromwell/pull/5661
 * https://github.com/broadinstitute/cromwell/pull/5660
