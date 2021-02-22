@@ -1,5 +1,7 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
+* https://engineering.avast.io/running-scala-steward-on-premise/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
 * https://qiita.com/cozima/items/c95cd7e55007d964ba3d
 * https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers
