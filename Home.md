@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* https://www.alexklibisz.com/2021/01/31/sane-scala-sbt-dependencies.html
 * https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
 * https://engineering.avast.io/running-scala-steward-on-premise/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
