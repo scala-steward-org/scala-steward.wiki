@@ -39,3 +39,5 @@
   Fixed by https://github.com/fthomas/scala-steward/pull/1179.
 
 * [ ] 2019-11-30: https://github.com/iheartradio/lihua/pull/75
+
+* [ ] 2018-11-05: https://github.com/scala-steward-org/scala-steward/issues/129
