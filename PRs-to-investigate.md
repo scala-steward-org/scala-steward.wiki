@@ -7,8 +7,6 @@
 
 * [ ] https://github.com/coursier/coursier/pull/1845
 
-* [ ] https://github.com/typelevel/cats/pull/3602
-
 * [ ] https://github.com/broadinstitute/cromwell/pull/5661
 
 * [ ] https://github.com/broadinstitute/cromwell/pull/5660
