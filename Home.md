@@ -38,6 +38,7 @@
 * 2019-04-24: https://twitter.com/milessabin/status/1120984341180497921
 
 ---
+* https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
 * https://arxiv.org/abs/2003.03172
 * https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
 * https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
