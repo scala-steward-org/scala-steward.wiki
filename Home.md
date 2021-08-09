@@ -22,11 +22,6 @@
 * 2019-03-20: [OVO’s 3rd Open Source Friday](https://tech.ovoenergy.com/ovos-3rd-open-source-friday/)
 * 2019-01-13: [Sync considered unethical](https://de.slideshare.net/TomaszKogut/sync-considered-unethical)
 
-## Scala Steward mentioned on Stack Overflow
-
-* 2020-04-05: https://stackoverflow.com/q/61037046/460387
-* 2019-01-22: https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
-
 ## Noteworthy mentions of Scala Steward on Twitter
 
 * 2021-03-22: https://twitter.com/Hugo_vrijswijk/status/1373939584724299783
@@ -40,6 +35,16 @@
 * 2019-05-22: https://twitter.com/tpolecat/status/1131233691730997249
 * 2019-04-24: https://twitter.com/milessabin/status/1120984341180497921
 
+## Scala Steward mentioned on Stack Overflow
+
+* 2020-04-05: https://stackoverflow.com/q/61037046/460387
+* 2019-01-22: https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
+
+## Scala Steward mentioned on Reddit
+
+* https://www.reddit.com/r/scala/comments/oznkrj/scala_projects_to_read_through/h81bx9x
+* https://www.reddit.com/r/scala/comments/ebjooo/is_there_a_consensus_around_dependencies_update/
+
 ---
 * https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
 * https://arxiv.org/abs/2003.03172
@@ -51,4 +56,3 @@
 * https://medium.com/permutive/community-engineering-report-ff89378e7614
 * https://github.com/iheartradio/lihua/pull/75
 * https://github.com/pulls?q=https%3A%2F%2Fraw.githubusercontent.com%2Fscalatest%2Fautofix%2Fe4de53fa40fac423bd64d165ff36bde38ce52388%2F3.1.x%2Frules%2Fsrc%2Fmain%2Fscala%2Forg%2Fscalatest%2Fautofix%2Fv3_1_x%2FRewriteDeprecatedNames.scala&type=Issues
-* https://www.reddit.com/r/scala/comments/ebjooo/is_there_a_consensus_around_dependencies_update/
