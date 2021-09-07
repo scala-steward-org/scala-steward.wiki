@@ -8,7 +8,7 @@
 * https://engineering.avast.io/running-scala-steward-on-premise/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
 * https://qiita.com/cozima/items/c95cd7e55007d964ba3d
-* https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers
+* 2020-10-17: [Big Timesavers for Busy Scala Developers](https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers)
 * 2020-10-17: https://xuwei-k.hatenablog.com/entry/2020/10/17/005726
 * 2020-10-05: [Scala Steward を CircleCI で定期実行させる方法](https://creators-note.chatwork.com/entry/2020/10/05/180208)
 * 2020-08-15: [Running scala steward on private repos](http://www.roundcrisis.com/2020/08/15/Scala-Steward-locally/)
