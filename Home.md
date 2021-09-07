@@ -7,7 +7,7 @@
 * https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
 * https://engineering.avast.io/running-scala-steward-on-premise/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
-* https://qiita.com/cozima/items/c95cd7e55007d964ba3d
+* 2020-11-06: [scala-stewardを導入して気づいたこと](https://qiita.com/cozima/items/c95cd7e55007d964ba3d)
 * 2020-10-17: [Big Timesavers for Busy Scala Developers](https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers)
 * 2020-10-17: https://xuwei-k.hatenablog.com/entry/2020/10/17/005726
 * 2020-10-05: [Scala Steward を CircleCI で定期実行させる方法](https://creators-note.chatwork.com/entry/2020/10/05/180208)
