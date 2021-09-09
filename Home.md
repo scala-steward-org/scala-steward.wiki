@@ -25,6 +25,7 @@
 ## Noteworthy mentions of Scala Steward on Twitter
 
 * 2021-09-01: https://twitter.com/etorreborre/status/1433186349037785096
+* 2021-08-18: https://twitter.com/Valencik/status/1427796193539723279
 * 2021-03-22: https://twitter.com/Hugo_vrijswijk/status/1373939584724299783
 * 2020-11-10: https://twitter.com/posco/status/1326235932937236481
 * 2020-02-11: https://twitter.com/dwijnand/status/1227236061019021314
