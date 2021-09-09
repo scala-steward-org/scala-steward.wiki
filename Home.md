@@ -3,9 +3,9 @@
 * https://arosien.github.io/talks/no-need-for-nih-typelevel-scalacon-20210520/index.html#/_scala_steward
 * https://scalapedia.com/articles/145/Scala+Steward%E3%81%A8GitHub+Actions%E3%81%A7%E4%BE%9D%E5%AD%98%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E6%9B%B4%E6%96%B0%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8B
 * https://hector.dev/2020/11/18/centralized-scala-steward-with-github-actions.html
-* https://www.alexklibisz.com/2021/01/31/sane-scala-sbt-dependencies.html
 * https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
+* 2021-01-31: [Sane Scala Dependencies in a Poly-Repo Codebase](https://www.alexklibisz.com/2021/01/31/sane-scala-sbt-dependencies.html)
 * 2020-11-06: [scala-stewardを導入して気づいたこと](https://qiita.com/cozima/items/c95cd7e55007d964ba3d)
 * 2020-10-17: [Big Timesavers for Busy Scala Developers](https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers)
 * 2020-10-17: https://xuwei-k.hatenablog.com/entry/2020/10/17/005726
