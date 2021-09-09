@@ -5,13 +5,13 @@
 * https://hector.dev/2020/11/18/centralized-scala-steward-with-github-actions.html
 * https://www.alexklibisz.com/2021/01/31/sane-scala-sbt-dependencies.html
 * https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
-* https://engineering.avast.io/running-scala-steward-on-premise/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
 * 2020-11-06: [scala-stewardを導入して気づいたこと](https://qiita.com/cozima/items/c95cd7e55007d964ba3d)
 * 2020-10-17: [Big Timesavers for Busy Scala Developers](https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers)
 * 2020-10-17: https://xuwei-k.hatenablog.com/entry/2020/10/17/005726
 * 2020-10-05: [Scala Steward を CircleCI で定期実行させる方法](https://creators-note.chatwork.com/entry/2020/10/05/180208)
 * 2020-08-15: [Running scala steward on private repos](http://www.roundcrisis.com/2020/08/15/Scala-Steward-locally/)
+* 2020-05-18: [Running Scala Steward On-premise](https://engineering.avast.io/running-scala-steward-on-premise/)
 * 2019-12-31: [Scala tooling in 2019](https://geirsson.com/2019.html)
 * 2019-11-26: [Is your infrastructure ready for microservices?](https://blog.softwaremill.com/is-your-infrastructure-ready-for-microservices-52a638032413)
 * 2019-11-12: [TMWL October’19 — Scala Steward, DB index and a React hack](https://blog.softwaremill.com/tmwl-october19-scala-steward-tables-in-db-index-and-a-react-hack-ec51e56aa581)
