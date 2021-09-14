@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
 * https://arosien.github.io/talks/no-need-for-nih-typelevel-scalacon-20210520/index.html#/_scala_steward
 * https://hector.dev/2020/11/18/centralized-scala-steward-with-github-actions.html
 * https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
@@ -53,13 +54,15 @@
 * 2021-03-05: [Bots Don't Mind Waiting, Do They? Comparing the Interaction With Automatically and Manually Created Pull Requests](https://arxiv.org/abs/2103.03591)
 * 2020-03-02: [Detecting and Characterizing Bots that Commit Code](https://arxiv.org/abs/2003.03172)
 
+## Noteworthy mentions of Scala Steward elsewhere
+
+* 2021-03-22: https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
+* 2019-12-03: https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
+* 2019-09-03: https://medium.com/permutive/community-engineering-report-ff89378e7614
+* 2019-08-29: https://habr.com/ru/company/oleg-bunin/blog/465391/
+* 2019-07-12: https://github.com/lightbend/mima/releases/tag/0.5.0
+
 ---
-* https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
-* https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
-* https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
+
 * http://w.pitula.me/presentations/2019-07-lxscala/#/
-* https://github.com/lightbend/mima/releases/tag/0.5.0
-* https://habr.com/ru/company/oleg-bunin/blog/465391/
-* https://medium.com/permutive/community-engineering-report-ff89378e7614
-* https://github.com/iheartradio/lihua/pull/75
-* https://github.com/pulls?q=https%3A%2F%2Fraw.githubusercontent.com%2Fscalatest%2Fautofix%2Fe4de53fa40fac423bd64d165ff36bde38ce52388%2F3.1.x%2Frules%2Fsrc%2Fmain%2Fscala%2Forg%2Fscalatest%2Fautofix%2Fv3_1_x%2FRewriteDeprecatedNames.scala&type=Issues
+
