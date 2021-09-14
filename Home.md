@@ -1,6 +1,5 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
-* https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
 * https://hector.dev/2020/11/18/centralized-scala-steward-with-github-actions.html
 * https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
@@ -17,6 +16,7 @@
 * 2019-11-26: [Is your infrastructure ready for microservices?](https://blog.softwaremill.com/is-your-infrastructure-ready-for-microservices-52a638032413)
 * 2019-11-12: [TMWL October’19 — Scala Steward, DB index and a React hack](https://blog.softwaremill.com/tmwl-october19-scala-steward-tables-in-db-index-and-a-react-hack-ec51e56aa581)
 * 2019-08-10: [Running scala-steward periodically on AWS Fargate](https://medium.com/@tanishiking/running-scala-steward-periodically-on-aws-fargate-3d3d202f0f7)
+* 2019-07-29: [Scala Steward by Jeff Martin at Scala in the City](https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city)
 * 2019-07-17: [Scala Steward: Der Roboter für das Dependency-Management](https://jaxenter.de/scala-steward-dependency-management-85361)
 * 2019-07-10: [Keep your projects up-to-date with Scala Steward](https://www.scala-lang.org/blog/2019/07/10/announcing-scala-steward.html)
 * 2019-07-05: [Pragmatic object-oriented tagless final](https://w.pitula.me/presentations/2019-07-lxscala/#/11/8)
