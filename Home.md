@@ -48,9 +48,13 @@
 * 2021-02-07: https://www.reddit.com/r/scala/comments/les6ij/sane_scala_dependencies_in_a_polyrepo_codebase/
 * 2019-12-16: https://www.reddit.com/r/scala/comments/ebjooo/is_there_a_consensus_around_dependencies_update/
 
+## Scala Steward in scientific literature
+
+* 2021-03-05: [Bots Don't Mind Waiting, Do They? Comparing the Interaction With Automatically and Manually Created Pull Requests](https://arxiv.org/abs/2103.03591)
+* 2020-03-02: [Detecting and Characterizing Bots that Commit Code](https://arxiv.org/abs/2003.03172)
+
 ---
 * https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
-* https://arxiv.org/abs/2003.03172
 * https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
 * https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
 * http://w.pitula.me/presentations/2019-07-lxscala/#/
