@@ -50,7 +50,7 @@
 * 2021-02-07: https://www.reddit.com/r/scala/comments/les6ij/sane_scala_dependencies_in_a_polyrepo_codebase/
 * 2019-12-16: https://www.reddit.com/r/scala/comments/ebjooo/is_there_a_consensus_around_dependencies_update/
 
-## Scala Steward in scientific literature
+## Scala Steward in the scientific literature
 
 * 2021-03-05: [Bots Don't Mind Waiting, Do They? Comparing the Interaction With Automatically and Manually Created Pull Requests](https://arxiv.org/abs/2103.03591)
 * 2020-03-02: [Detecting and Characterizing Bots that Commit Code](https://arxiv.org/abs/2003.03172)
