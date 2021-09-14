@@ -1,10 +1,10 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
 * https://www.signifytechnology.com/blog/2019/07/scala-steward-by-jeff-martin-at-scala-in-the-city
-* https://arosien.github.io/talks/no-need-for-nih-typelevel-scalacon-20210520/index.html#/_scala_steward
 * https://hector.dev/2020/11/18/centralized-scala-steward-with-github-actions.html
 * https://engineering.avast.io/automating-pr-merging-with-bulldozer-and-policybot/
 * https://xuwei-k.hatenablog.com/entry/2020/12/21/123946
+* 2021-05-20: [No Need for NIH: Leveraging the Typelevel Stack in the Enterprise](https://arosien.github.io/talks/no-need-for-nih-typelevel-scalacon-20210520/index.html#/_scala_steward)
 * 2021-03-21: [Scala StewardとGitHub Actionsで依存ライブラリの更新を自動化する](https://scalapedia.com/articles/145/Scala+Steward%E3%81%A8GitHub+Actions%E3%81%A7%E4%BE%9D%E5%AD%98%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E6%9B%B4%E6%96%B0%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8B)
 * 2021-01-31: [Sane Scala Dependencies in a Poly-Repo Codebase](https://www.alexklibisz.com/2021/01/31/sane-scala-sbt-dependencies.html)
 * 2020-11-06: [scala-stewardを導入して気づいたこと](https://qiita.com/cozima/items/c95cd7e55007d964ba3d)
@@ -19,6 +19,7 @@
 * 2019-08-10: [Running scala-steward periodically on AWS Fargate](https://medium.com/@tanishiking/running-scala-steward-periodically-on-aws-fargate-3d3d202f0f7)
 * 2019-07-17: [Scala Steward: Der Roboter für das Dependency-Management](https://jaxenter.de/scala-steward-dependency-management-85361)
 * 2019-07-10: [Keep your projects up-to-date with Scala Steward](https://www.scala-lang.org/blog/2019/07/10/announcing-scala-steward.html)
+* 2019-07-05: [Pragmatic object-oriented tagless final](https://w.pitula.me/presentations/2019-07-lxscala/#/11/8)
 * 2019-05-28: [How we manage our Scala dependencies at Chartboost](https://engineering.chartboost.com/how-we-manage-our-scala-dependencies-at-chartboost-5983f55e3632)
 * 2019-03-20: [OVO’s 3rd Open Source Friday](https://tech.ovoenergy.com/ovos-3rd-open-source-friday/)
 * 2019-01-13: [Sync considered unethical](https://de.slideshare.net/TomaszKogut/sync-considered-unethical)
@@ -61,8 +62,3 @@
 * 2019-09-03: https://medium.com/permutive/community-engineering-report-ff89378e7614
 * 2019-08-29: https://habr.com/ru/company/oleg-bunin/blog/465391/
 * 2019-07-12: https://github.com/lightbend/mima/releases/tag/0.5.0
-
----
-
-* http://w.pitula.me/presentations/2019-07-lxscala/#/
-
