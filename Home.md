@@ -44,8 +44,9 @@
 
 ## Scala Steward mentioned on Reddit
 
-* https://www.reddit.com/r/scala/comments/oznkrj/scala_projects_to_read_through/h81bx9x
-* https://www.reddit.com/r/scala/comments/ebjooo/is_there_a_consensus_around_dependencies_update/
+* 2021-08-07: https://www.reddit.com/r/scala/comments/oznkrj/scala_projects_to_read_through/h81bx9x
+* 2021-02-07: https://www.reddit.com/r/scala/comments/les6ij/sane_scala_dependencies_in_a_polyrepo_codebase/
+* 2019-12-16: https://www.reddit.com/r/scala/comments/ebjooo/is_there_a_consensus_around_dependencies_update/
 
 ---
 * https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
