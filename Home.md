@@ -55,6 +55,8 @@
 * 2021-03-05: [Bots Don't Mind Waiting, Do They? Comparing the Interaction With Automatically and Manually Created Pull Requests](https://arxiv.org/abs/2103.03591)
 * 2020-03-02: [Detecting and Characterizing Bots that Commit Code](https://arxiv.org/abs/2003.03172)
 
+[Google Scholar search](https://scholar.google.de/scholar?q=scala-steward)
+
 ## Noteworthy mentions of Scala Steward elsewhere
 
 * 2021-03-22: https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
