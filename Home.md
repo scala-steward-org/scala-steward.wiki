@@ -38,6 +38,7 @@
 * 2019-07-12: https://twitter.com/kubukoz/status/1149591147880169475
 * 2019-05-22: https://twitter.com/tpolecat/status/1131233691730997249
 * 2019-04-24: https://twitter.com/milessabin/status/1120984341180497921
+* 2018-09-11: https://twitter.com/fst9000/status/1039627266597236736
 
 ## Scala Steward mentioned on Stack Overflow
 
