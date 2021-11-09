@@ -62,6 +62,7 @@
 
 ## Noteworthy mentions of Scala Steward elsewhere
 
+* 2021-11-02: https://contributors.scala-lang.org/t/coordinate-compiler-and-tooling-releases/5312
 * 2021-03-22: https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
 * 2019-12-03: https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
 * 2019-09-03: https://medium.com/permutive/community-engineering-report-ff89378e7614
