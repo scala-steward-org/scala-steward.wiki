@@ -40,6 +40,8 @@
 * 2019-04-24: https://twitter.com/milessabin/status/1120984341180497921
 * 2018-09-11: https://twitter.com/fst9000/status/1039627266597236736
 
+[Twitter search](https://twitter.com/search?q=scala-steward&src=typed_query&f=live)
+
 ## Scala Steward mentioned on Stack Overflow
 
 * 2020-04-05: https://stackoverflow.com/q/61037046/460387
