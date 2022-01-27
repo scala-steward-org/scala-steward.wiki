@@ -45,6 +45,8 @@
 * 2020-04-05: https://stackoverflow.com/q/61037046/460387
 * 2019-01-22: https://stackoverflow.com/questions/54303288/automatically-update-sbt-dependencies-to-latest-version
 
+[Stack Overflow search](https://stackoverflow.com/search?q=scala-steward)
+
 ## Scala Steward mentioned on Reddit
 
 * 2021-08-07: https://www.reddit.com/r/scala/comments/oznkrj/scala_projects_to_read_through/h81bx9x
