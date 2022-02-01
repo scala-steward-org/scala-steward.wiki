@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* 2022-01-15: [Updating multiple repositories with Scala Steward and GitHub Actions](https://alejandrohdezma.com/blog/updating-multiple-repositories-with-scala-steward-and-github-actions)
 * 2021-05-20: [No Need for NIH: Leveraging the Typelevel Stack in the Enterprise](https://arosien.github.io/talks/no-need-for-nih-typelevel-scalacon-20210520/index.html#/_scala_steward)
 * 2021-03-21: [Scala StewardとGitHub Actionsで依存ライブラリの更新を自動化する](https://scalapedia.com/articles/145/Scala+Steward%E3%81%A8GitHub+Actions%E3%81%A7%E4%BE%9D%E5%AD%98%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E6%9B%B4%E6%96%B0%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8B)
 * 2021-01-31: [Sane Scala Dependencies in a Poly-Repo Codebase](https://www.alexklibisz.com/2021/01/31/sane-scala-sbt-dependencies.html)
