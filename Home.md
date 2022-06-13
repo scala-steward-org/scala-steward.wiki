@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* https://www.m3tech.blog/entry/2022/06/13/142100
 * https://softwaremill.com/three-tools-to-improve-your-scala-workflow/
 * 2022-03-01: [GitLab を利用したプロジェクトに Scala Steward を導入して依存関係を継続的に更新する仕組みを作った話](https://inside.pixiv.blog/2022/03/01/155500)
 * 2022-01-15: [Updating multiple repositories with Scala Steward and GitHub Actions](https://alejandrohdezma.com/blog/updating-multiple-repositories-with-scala-steward-and-github-actions)
