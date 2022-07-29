@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* 2022-07-18: [Secure the Dependencies of your Scala Project on GitHub](https://scala-lang.org/blog/2022/07/18/secure-your-dependencies-on-github.html)
 * https://www.m3tech.blog/entry/2022/06/13/142100
 * https://softwaremill.com/three-tools-to-improve-your-scala-workflow/
 * 2022-03-01: [GitLab を利用したプロジェクトに Scala Steward を導入して依存関係を継続的に更新する仕組みを作った話](https://inside.pixiv.blog/2022/03/01/155500)
@@ -56,6 +57,7 @@
 
 ## Scala Steward mentioned on Reddit
 
+* 2022-07-18: https://www.reddit.com/r/scala/comments/w1zu5w/secure_the_dependencies_of_your_scala_project_on/
 * 2022-03-08: https://www.reddit.com/r/scala/comments/t9hhme/looking_for_a_really_goodcomplex_example_codebase/
 * 2021-08-07: https://www.reddit.com/r/scala/comments/oznkrj/scala_projects_to_read_through/h81bx9x
 * 2021-02-07: https://www.reddit.com/r/scala/comments/les6ij/sane_scala_dependencies_in_a_polyrepo_codebase/
