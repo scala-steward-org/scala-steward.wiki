@@ -2,7 +2,7 @@
 
 * 2022-12-02: [Scala Steward 2022年のハイライト](https://blog.exoego.net/2022/12/scala-steward-2022.html)
 * 2022-07-18: [Secure the Dependencies of your Scala Project on GitHub](https://scala-lang.org/blog/2022/07/18/secure-your-dependencies-on-github.html)
-* https://www.m3tech.blog/entry/2022/06/13/142100
+* 2022-06-13: [ScalaプロダクトにScala Stewardを導入しました](https://www.m3tech.blog/entry/2022/06/13/142100)
 * 2022-03-21: [Three tools to improve your Scala workflow](https://softwaremill.com/three-tools-to-improve-your-scala-workflow/)
 * 2022-03-01: [GitLab を利用したプロジェクトに Scala Steward を導入して依存関係を継続的に更新する仕組みを作った話](https://inside.pixiv.blog/2022/03/01/155500)
 * 2022-02-02: [Scala Steward without the noise](https://medium.com/permutive/scala-steward-without-the-noise-da7424f3c315)
@@ -15,7 +15,7 @@
 * 2020-11-18: [Centralized Scala Steward with GitHub Actions](https://hector.dev/2020/11/18/centralized-scala-steward-with-github-actions.html)
 * 2020-11-06: [scala-stewardを導入して気づいたこと](https://qiita.com/cozima/items/c95cd7e55007d964ba3d)
 * 2020-10-17: [Big Timesavers for Busy Scala Developers](https://speakerdeck.com/exoego/big-timesavers-for-busy-scala-developers)
-* 2020-10-17: https://xuwei-k.hatenablog.com/entry/2020/10/17/005726
+* 2020-10-17: [GitHub Actionsとscala-stewardを組み合わせてtokenやbot accountの用意すらせずにpull reqを送ってもらう方法](https://xuwei-k.hatenablog.com/entry/2020/10/17/005726)
 * 2020-10-05: [Scala Steward を CircleCI で定期実行させる方法](https://creators-note.chatwork.com/entry/2020/10/05/180208)
 * 2020-08-15: [Running scala steward on private repos](http://www.roundcrisis.com/2020/08/15/Scala-Steward-locally/)
 * 2020-05-18: [Running Scala Steward On-premise](https://engineering.avast.io/running-scala-steward-on-premise/)
