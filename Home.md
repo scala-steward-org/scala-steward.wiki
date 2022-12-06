@@ -3,7 +3,7 @@
 * 2022-12-02: [Scala Steward 2022年のハイライト](https://blog.exoego.net/2022/12/scala-steward-2022.html)
 * 2022-07-18: [Secure the Dependencies of your Scala Project on GitHub](https://scala-lang.org/blog/2022/07/18/secure-your-dependencies-on-github.html)
 * https://www.m3tech.blog/entry/2022/06/13/142100
-* https://softwaremill.com/three-tools-to-improve-your-scala-workflow/
+* 2022-03-21: [Three tools to improve your Scala workflow](https://softwaremill.com/three-tools-to-improve-your-scala-workflow/)
 * 2022-03-01: [GitLab を利用したプロジェクトに Scala Steward を導入して依存関係を継続的に更新する仕組みを作った話](https://inside.pixiv.blog/2022/03/01/155500)
 * 2022-02-02: [Scala Steward without the noise](https://medium.com/permutive/scala-steward-without-the-noise-da7424f3c315)
 * 2022-01-15: [Updating multiple repositories with Scala Steward and GitHub Actions](https://alejandrohdezma.com/blog/updating-multiple-repositories-with-scala-steward-and-github-actions)
