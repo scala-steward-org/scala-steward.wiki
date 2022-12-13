@@ -1,6 +1,7 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
 * 2022-12-02: [Scala Steward 2022年のハイライト](https://blog.exoego.net/2022/12/scala-steward-2022.html)
+* 2022-11-01: [Alles neu macht der Bot: Bibliotheken aktualisieren mit Scala-Steward und Renovate](https://inoio.de/blog/2022/11/01/alles-neu-macht-der-bot/)
 * 2022-07-18: [Secure the Dependencies of your Scala Project on GitHub](https://scala-lang.org/blog/2022/07/18/secure-your-dependencies-on-github.html)
 * 2022-06-13: [ScalaプロダクトにScala Stewardを導入しました](https://www.m3tech.blog/entry/2022/06/13/142100)
 * 2022-03-21: [Three tools to improve your Scala workflow](https://softwaremill.com/three-tools-to-improve-your-scala-workflow/)
