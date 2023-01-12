@@ -32,6 +32,10 @@
 * 2019-03-20: [OVO’s 3rd Open Source Friday](https://tech.ovoenergy.com/ovos-3rd-open-source-friday/)
 * 2019-01-13: [Sync considered unethical](https://de.slideshare.net/TomaszKogut/sync-considered-unethical)
 
+## Scala Steward mentioned on [Scala Contributors](https://contributors.scala-lang.org/)
+
+[Scala Contributors Search](https://contributors.scala-lang.org/search?q=%22Scala%20Steward%22)
+
 ## Noteworthy mentions of Scala Steward on Twitter
 
 * 2022-06-01: [https://twitter.com/fst9000/status/1532088018084978689](https://web.archive.org/web/20220601195405/https://twitter.com/fst9000/status/1532088018084978689)
