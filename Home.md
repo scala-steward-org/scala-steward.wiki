@@ -36,7 +36,11 @@
 
 ## Scala Steward mentioned on [Scala Contributors](https://contributors.scala-lang.org/)
 
-[Scala Contributors Search](https://contributors.scala-lang.org/search?q=%22Scala%20Steward%22)
+[Scala Contributors search](https://contributors.scala-lang.org/search?q=%22Scala%20Steward%22)
+
+## Scala Steward mentioned on Mastodon
+
+[Mastodon search](https://mastodon.social/tags/ScalaSteward)
 
 ## Noteworthy mentions of Scala Steward on Twitter
 
