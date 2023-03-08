@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* 2023-02-24: [A solid checklist for configuring new Scala projects](https://softwaremill.com/new-scala-project-checklist/)
 * 2023-01-28: [Automerge your Scala Steward pull-requests](https://perevillega.com/posts/scala-steward-automerge/)
 * 2022-12-02: [Scala Steward 2022年のハイライト](https://blog.exoego.net/2022/12/scala-steward-2022.html)
 * 2022-11-01: [Alles neu macht der Bot: Bibliotheken aktualisieren mit Scala-Steward und Renovate](https://inoio.de/blog/2022/11/01/alles-neu-macht-der-bot/)
