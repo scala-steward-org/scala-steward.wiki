@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* 2023-04-13: [How Software Bill of Materials change the dependency game](https://engineering.zalando.com/posts/2023/04/how-sboms-change-the-dependency-game.html)
 * 2023-02-24: [A solid checklist for configuring new Scala projects](https://softwaremill.com/new-scala-project-checklist/)
 * 2023-02-23: [Tools that can speed up your programming work](https://softwaremill.com/tools-that-can-speed-up-your-programming-work/)
 * 2023-01-28: [Automerge your Scala Steward pull-requests](https://perevillega.com/posts/scala-steward-automerge/)
