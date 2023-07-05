@@ -38,6 +38,9 @@
 
 ## Scala Steward mentioned on [Scala Contributors](https://contributors.scala-lang.org/)
 
+* 2021-11-02: https://contributors.scala-lang.org/t/coordinate-compiler-and-tooling-releases/5312
+* 2019-12-03: https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
+
 [Scala Contributors search](https://contributors.scala-lang.org/search?q=%22Scala%20Steward%22)
 
 ## Scala Steward mentioned on Mastodon
@@ -89,9 +92,7 @@
 
 ## Noteworthy mentions of Scala Steward elsewhere
 
-* 2021-11-02: https://contributors.scala-lang.org/t/coordinate-compiler-and-tooling-releases/5312
 * 2021-03-22: https://github.com/typelevel/cats-effect/releases/tag/v3.0.0-RC3
-* 2019-12-03: https://contributors.scala-lang.org/t/status-of-rewrite-tool/3839/6
 * 2019-09-03: https://medium.com/permutive/community-engineering-report-ff89378e7614
 * 2019-08-29: https://habr.com/ru/company/oleg-bunin/blog/465391/
 * 2019-07-12: https://github.com/lightbend/mima/releases/tag/0.5.0
