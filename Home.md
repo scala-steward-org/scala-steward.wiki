@@ -1,5 +1,6 @@
 ## Blog posts, talks, or slides that mention Scala Steward
 
+* 2024-12-26: [Gems in the Scala Ecosystem](https://www.enhan.eu/gems-in-the-scala-ecosystem/)
 * 2024-02-16: [Automagic Scala Migrations](https://cptwunderlich.github.io/2024/02/16/scala_migrations.html)
 * 2023-04-13: [How Software Bill of Materials change the dependency game](https://engineering.zalando.com/posts/2023/04/how-sboms-change-the-dependency-game.html)
 * 2023-03-19: [Useful Automation Tools for Scala Development](https://yadukrishnan.live/useful-automation-tools-for-scala-development#heading-4-scala-steward)
